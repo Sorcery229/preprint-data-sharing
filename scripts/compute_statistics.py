@@ -42,9 +42,12 @@ def main(d):
             df[c] = pd.to_datetime(df[c], errors="coerce")
         df = df.dropna(subset=["preprint_date", "release", "pubdate"])
         rel, pre, pub = df["release"], df["preprint_date"], df["pubdate"]
+        # one-week tolerance: released within 7 days after publication counts as
+        # released at publication, not after it (applied to both repositories)
+        grace = pd.Timedelta(days=7)
         at = (rel <= pre).mean() * 100
-        between = ((rel > pre) & (rel <= pub)).mean() * 100
-        after = (rel > pub).mean() * 100
+        between = ((rel > pre) & (rel <= pub + grace)).mean() * 100
+        after = (rel > pub + grace).mean() * 100
         print(f"{name}: n={len(df):,}  at/before-preprint={at:.1f}%  "
               f"between={between:.1f}%  after-publication={after:.1f}%")
 

@@ -26,12 +26,16 @@ preprint are excluded as reused pre-existing data).
 | Measure | GEO | SRA |
 |---|--:|--:|
 | Primary preprint-linked datasets | 23,174 | 23,647 |
-| % public at/before preprint posting | 9.2% | 9.2% |
+| % public at/before preprint posting | 9.2% | 9.3% |
 | Median months, submission to release | 5.1 | 4.8 |
 | Median months, preprint to release | 6.7 | 6.3 |
 | Median months, release to publication | 1.0 | 1.0 |
-| % released between preprint and publication | 66.3% | 60.6% |
-| % released only after publication | 24.4% | 30.2% |
+| % released between preprint and publication | 74.2% | 69.0% |
+| % released only after publication | 16.6% | 21.8% |
+
+The between/after split uses a one-week tolerance window: a dataset released within
+seven days after journal publication is counted as released at publication, not after it.
+Applied consistently to both repositories.
 
 ## 3. Accession disclosure in preprints
 

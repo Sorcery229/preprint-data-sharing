@@ -7,13 +7,13 @@ fullset,median release->publication (days),1,-3
 fullset,% public >=6 months before publication,8.5,10.7
 preprint,primary preprint-linked datasets,23174,23647
 preprint,% of publication-linked datasets with a preprint,11.3,12.1
-preprint,% public at/before preprint posting,9.2,9.2
+preprint,% public at/before preprint posting,9.2,9.3
 preprint,median months submission->release,5.1,4.8
 preprint,median months preprint->release,6.7,6.3
 preprint,median months release->publication,1.0,1.0
-preprint,% released between preprint and publication,66.3,60.6
-preprint,% released only after publication,24.4,30.2
-accession,% preprint-accession pairs with accession in preprint text (both repos: 40.2),40.2,40.2
+preprint,% released between preprint and publication (1-week grace),74.2,69.0
+preprint,% released after publication (>1 week after),16.6,21.8
+accession,% preprint-accession pairs with accession in preprint text,40.2,40.2
 human,"median months preprint->release, human",7.2,7.1
 human,"median months preprint->release, non-human",6.2,5.9
 human,Mann-Whitney U p-value (human vs non-human),5.2e-26,3.3e-34

@@ -35,6 +35,10 @@
 ## Statistics
 
 - Interval medians use a 30.44-day month.
+- The release-timing buckets (at/before preprint, between preprint and publication,
+  after publication) use a one-week tolerance on the publication boundary: a dataset
+  released within seven days after publication is counted as released at publication
+  rather than after it. The same window is applied to both repositories.
 - Human vs non-human release delay compared with the Mann-Whitney U test.
 - Organism labels harmonized against NCBI Taxonomy.
 
