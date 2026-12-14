@@ -1,0 +1,5 @@
+repo,scope,n,sub->public_med_mo,public->publn_med_mo,pct_public_by_publication,public_vs_preprint_med_mo,pct_public_by_preprint
+GEO,full three-date,221213,4.17,0.03,55.0,,
+SRA,full three-date (real ENA release),228482,7.16,-0.1,46.7,,
+GEO,preprint-linked,24960,5.55,1.05,76.0,6.44,11.1
+SRA,preprint-linked,27598,4.99,0.95,68.2,6.34,12.0
